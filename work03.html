@@ -1,0 +1,814 @@
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=utf-8"/><title>沙特爾配色&amp;辰宇落雁體</title><style>
+/* cspell:disable-file */
+/* webkit printing magic: print all background colors */
+html {
+	-webkit-print-color-adjust: exact;
+}
+* {
+	box-sizing: border-box;
+	-webkit-print-color-adjust: exact;
+}
+
+html,
+body {
+	margin: 0;
+	padding: 0;
+}
+@media only screen {
+	body {
+		margin: 2em auto;
+		max-width: 900px;
+		color: rgb(55, 53, 47);
+	}
+}
+
+body {
+	line-height: 1.5;
+	white-space: pre-wrap;
+}
+
+a,
+a.visited {
+	color: inherit;
+	text-decoration: underline;
+}
+
+.pdf-relative-link-path {
+	font-size: 80%;
+	color: #444;
+}
+
+h1,
+h2,
+h3 {
+	letter-spacing: -0.01em;
+	line-height: 1.2;
+	font-weight: 600;
+	margin-bottom: 0;
+}
+
+/* Override strong tags inside headings to maintain consistent weight */
+h1 strong,
+h2 strong,
+h3 strong {
+	font-weight: 600;
+}
+
+.page-title {
+	font-size: 2.5rem;
+	font-weight: 700;
+	margin-top: 0;
+	margin-bottom: 0.75em;
+}
+
+h1 {
+	font-size: 1.875rem;
+	margin-top: 1.875rem;
+}
+
+h2 {
+	font-size: 1.5rem;
+	margin-top: 1.5rem;
+}
+
+h3 {
+	font-size: 1.25rem;
+	margin-top: 1.25rem;
+}
+
+.source {
+	border: 1px solid #ddd;
+	border-radius: 3px;
+	padding: 1.5em;
+	word-break: break-all;
+}
+
+.callout {
+	border-radius: 10px;
+	padding: 1rem;
+	/* Paint a complete callout box on every PDF page fragment. */
+	-webkit-box-decoration-break: clone;
+	box-decoration-break: clone;
+}
+
+/* For default-background callouts, render the border outline. */
+.callout.block-color-default_background {
+	border: 1px solid rgba(55, 53, 47, 0.09);
+}
+
+figure {
+	margin: 1.25em 0;
+	page-break-inside: avoid;
+}
+
+/*
+ * Toggles and callouts hold arbitrary content, so they can easily be taller
+ * than a page. They must stay breakable: avoiding breaks inside them makes
+ * Chromium push the whole block onto the next page, which leaves the previous
+ * page mostly empty before every long toggle.
+ */
+details,
+aside {
+	margin: 1.25em 0;
+}
+
+/* Keep a toggle's title on the same page as the start of its content. */
+summary {
+	page-break-after: avoid;
+	break-after: avoid;
+}
+
+/*
+ * Toggle headings render as <h1/h2/h3 style="display:inline-block"> inside
+ * <summary>. Without this reset, the heading's margin-top pushes it below the
+ * ::marker (▼), so the triangle and the title appear on separate lines.
+ */
+summary h1,
+summary h2,
+summary h3,
+summary h4 {
+	margin-top: 0;
+}
+
+figcaption {
+	opacity: 0.5;
+	font-size: 85%;
+	margin-top: 0.5em;
+}
+
+mark {
+	background-color: transparent;
+}
+
+.indented {
+	padding-left: 1.5em;
+}
+
+hr {
+	background: transparent;
+	display: block;
+	width: 100%;
+	height: 1px;
+	visibility: visible;
+	border: none;
+	border-bottom: 1px solid rgba(55, 53, 47, 0.09);
+}
+
+img {
+	max-width: 100%;
+}
+
+@media only print {
+	img {
+		max-height: 100vh;
+		object-fit: contain;
+	}
+
+	table.collection-content {
+		width: 100%;
+		table-layout: fixed;
+	}
+
+	table.collection-content th,
+	table.collection-content td {
+		overflow-wrap: anywhere;
+	}
+
+	table.collection-content td > .user,
+	table.collection-content td > time {
+		white-space: pre-wrap;
+	}
+}
+
+@page {
+	margin: 1in;
+}
+
+.collection-content-wrapper {
+	overflow-x: auto;
+}
+
+@media only print {
+	.collection-content-wrapper {
+		overflow-x: visible;
+	}
+}
+
+.collection-content {
+	font-size: 0.875rem;
+}
+
+.collection-content td {
+	white-space: pre-wrap;
+	word-break: break-word;
+}
+
+.column-list {
+	display: flex;
+	gap: 46px;
+}
+
+.column {
+	min-width: 0;
+	overflow: hidden;
+}
+
+.column > *:first-child {
+	margin-top: 0;
+}
+
+.table_of_contents-item {
+	display: block;
+	font-size: 0.875rem;
+	line-height: 1.3;
+	padding-inline: 0.125rem;
+	padding-block: 0.375rem;
+}
+
+.table_of_contents-indent-1 {
+	margin-left: 1.5rem;
+}
+
+.table_of_contents-indent-2 {
+	margin-left: 3rem;
+}
+
+.table_of_contents-indent-3 {
+	margin-left: 4.5rem;
+}
+
+.table_of_contents-link {
+	text-decoration: none;
+	opacity: 0.7;
+	border-bottom: 1px solid rgba(55, 53, 47, 0.18);
+}
+
+table,
+th,
+td {
+	border: 1px solid rgba(55, 53, 47, 0.09);
+}
+
+table {
+	border-collapse: collapse;
+	border-left: none;
+	border-right: none;
+}
+
+th,
+td {
+	font-weight: normal;
+	padding: 0.25em 0.5em;
+	line-height: 1.5;
+	min-height: 1.5em;
+	text-align: left;
+}
+
+th {
+	color: rgba(55, 53, 47, 0.6);
+}
+
+ol,
+ul {
+	margin: 0;
+	margin-block-start: 0.6em;
+	margin-block-end: 0.6em;
+}
+
+li > ol:first-child,
+li > ul:first-child {
+	margin-block-start: 0.6em;
+}
+
+ul > li {
+	list-style: disc;
+}
+
+ul.to-do-list {
+	padding-inline-start: 0;
+}
+
+ul.to-do-list > li {
+	list-style: none;
+}
+
+.to-do-children-checked {
+	text-decoration: line-through;
+	opacity: 0.375;
+}
+
+ul.toggle > li {
+	list-style: none;
+}
+
+ul {
+	padding-inline-start: 1.7em;
+}
+
+ul > li {
+	padding-left: 0.1em;
+}
+
+ol {
+	padding-inline-start: 1.6em;
+}
+
+ol.numbered-list.numbered-list-digits-2 {
+	padding-inline-start: 2em;
+}
+
+ol.numbered-list.numbered-list-digits-3plus {
+	padding-inline-start: 2.4em;
+}
+
+ol > li {
+	padding-left: 0.2em;
+}
+
+.mono ol {
+	padding-inline-start: 2em;
+}
+
+.mono ol > li {
+	text-indent: -0.4em;
+}
+
+.toggle {
+	padding-inline-start: 0em;
+	list-style-type: none;
+}
+
+/* Indent toggle children */
+.toggle > li > details {
+	padding-left: 1.7em;
+}
+
+.toggle > li > details > summary {
+	margin-left: -1.1em;
+}
+
+.selected-value {
+	display: inline-block;
+	padding: 0 0.5em;
+	background: rgba(206, 205, 202, 0.5);
+	border-radius: 3px;
+	margin-right: 0.5em;
+	margin-top: 0.3em;
+	margin-bottom: 0.3em;
+	white-space: nowrap;
+}
+
+.collection-title {
+	display: inline-block;
+	margin-right: 1em;
+}
+
+.page-description {
+	margin-bottom: 2em;
+}
+
+.simple-table {
+	margin-top: 1em;
+	font-size: 0.875rem;
+	empty-cells: show;
+}
+.simple-table td {
+	height: 29px;
+	min-width: 120px;
+}
+
+.simple-table th {
+	height: 29px;
+	min-width: 120px;
+}
+
+.simple-table-header-color {
+	background: rgb(247, 246, 243);
+	color: black;
+}
+.simple-table-header {
+	font-weight: 500;
+}
+
+time {
+	opacity: 0.5;
+}
+
+.icon {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	max-width: 1.2em;
+	max-height: 1.2em;
+	text-decoration: none;
+	vertical-align: text-bottom;
+	margin-right: 0.5em;
+}
+
+/*
+ * Render emoji icons using a ::before pseudo-element to keep the glyph
+ * out of the DOM textContent traversal. This avoids double-rendering icons
+ * in callouts and page titles.
+ * NOTE(slim/html-export-pseudo-icons): I can't tagref this because it will
+ * flag as a duplicate tag after codegen.
+ */
+.icon[data-emoji]::before {
+	content: attr(data-emoji);
+}
+
+img.icon {
+	border-radius: 3px;
+}
+
+.callout img.notion-static-icon {
+	width: 1em;
+	height: 1em;
+}
+
+.callout p {
+	margin: 0;
+}
+
+.callout h1,
+.callout h2,
+.callout h3 {
+	margin: 0 0 0.6rem;
+}
+
+.user-icon {
+	width: 1.5em;
+	height: 1.5em;
+	border-radius: 100%;
+	margin-right: 0.5rem;
+}
+
+.user-icon-inner {
+	font-size: 0.8em;
+}
+
+.text-icon {
+	border: 1px solid #000;
+	text-align: center;
+}
+
+.page-cover-image {
+	display: block;
+	object-fit: cover;
+	width: 100%;
+	max-height: 30vh;
+}
+
+.page-header-icon {
+	font-size: 3rem;
+	margin-bottom: 1rem;
+}
+
+.page-header-icon-with-cover {
+	margin-top: -0.72em;
+	margin-left: 0.07em;
+}
+
+.page-header-icon img {
+	border-radius: 3px;
+}
+
+.link-to-page {
+	margin: 1em 0;
+	padding: 0;
+	border: none;
+	font-weight: 500;
+}
+
+p > .user {
+	opacity: 0.5;
+}
+
+td > .user,
+td > time {
+	white-space: nowrap;
+}
+
+input[type="checkbox"] {
+	margin-right: 0.4em;
+	vertical-align: middle;
+}
+
+p {
+	margin-top: 0.5em;
+	margin-bottom: 0.5em;
+}
+
+.image {
+	border: none;
+	margin: 1.5em 0;
+	padding: 0;
+	border-radius: 0;
+	text-align: center;
+}
+
+.code,
+code {
+	background: rgba(135, 131, 120, 0.15);
+	border-radius: 3px;
+	padding: 0.2em 0.4em;
+	border-radius: 3px;
+	font-size: 85%;
+	tab-size: 2;
+}
+
+code {
+	color: #eb5757;
+}
+
+.code {
+	padding: 1.5em 1em;
+}
+
+.code-wrap {
+	white-space: pre-wrap;
+	word-break: break-all;
+}
+
+.code > code {
+	background: none;
+	padding: 0;
+	font-size: 100%;
+	color: inherit;
+}
+
+blockquote {
+	font-size: 1em;
+	margin: 1em 0;
+	padding-left: 1em;
+	border-left: 3px solid rgb(55, 53, 47);
+}
+
+blockquote.quote-large {
+	font-size: 1.25em;
+}
+
+.bookmark {
+	text-decoration: none;
+	max-height: 8em;
+	padding: 0;
+	display: flex;
+	width: 100%;
+	align-items: stretch;
+}
+
+a.bookmark {
+	max-height: none;
+	overflow: hidden;
+}
+
+.bookmark-title {
+	font-size: 0.85em;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	height: 1.75em;
+	white-space: nowrap;
+}
+
+.bookmark-text {
+	display: flex;
+	flex-direction: column;
+}
+
+.bookmark-info {
+	flex: 4 1 180px;
+	min-width: 0;
+	padding: 12px 14px 14px;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+}
+
+.bookmark-image {
+	width: 33%;
+	flex: 1 1 180px;
+	min-width: 0;
+	/* Let the text set the card height, not the cover's intrinsic size. */
+	contain: size;
+	object-fit: cover;
+	border-radius: 1px;
+}
+
+.bookmark-description {
+	color: rgba(55, 53, 47, 0.6);
+	font-size: 0.75em;
+	display: -webkit-box;
+	-webkit-box-orient: vertical;
+	-webkit-line-clamp: 2;
+	overflow: hidden;
+	white-space: normal;
+	word-break: normal;
+	overflow-wrap: anywhere;
+}
+
+.bookmark-href {
+	font-size: 0.75em;
+	margin-top: 0.25em;
+}
+
+.bookmark-info > .bookmark-href {
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.tab {
+	margin: 1.25em 0;
+	padding-inline: 1rem;
+	border: 1px solid rgba(55, 53, 47, 0.09);
+}
+
+.sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol"; }
+.code { font-family: "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace; }
+.serif { font-family: Lyon-Text, Georgia, ui-serif, serif; }
+.mono { font-family: iawriter-mono, Nitti, Menlo, Courier, monospace; }
+.pdf .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK JP'; }
+.pdf:lang(zh-CN) .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK SC'; }
+.pdf:lang(zh-TW) .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK TC'; }
+.pdf:lang(ko-KR) .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK KR'; }
+.pdf .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK JP'; }
+.pdf:lang(zh-CN) .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK SC'; }
+.pdf:lang(zh-TW) .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK TC'; }
+.pdf:lang(ko-KR) .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK KR'; }
+.pdf .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK JP'; }
+.pdf:lang(zh-CN) .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK SC'; }
+.pdf:lang(zh-TW) .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK TC'; }
+.pdf:lang(ko-KR) .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK KR'; }
+.pdf .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK JP'; }
+.pdf:lang(zh-CN) .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK SC'; }
+.pdf:lang(zh-TW) .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK TC'; }
+.pdf:lang(ko-KR) .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK KR'; }
+.highlight-default {
+	color: rgba(44, 44, 43, 1);
+}
+.highlight-gray {
+	color: rgba(125, 122, 117, 1);
+	fill: rgba(125, 122, 117, 1);
+}
+.highlight-brown {
+	color: rgba(159, 118, 90, 1);
+	fill: rgba(159, 118, 90, 1);
+}
+.highlight-orange {
+	color: rgba(210, 123, 45, 1);
+	fill: rgba(210, 123, 45, 1);
+}
+.highlight-yellow {
+	color: rgba(203, 148, 52, 1);
+	fill: rgba(203, 148, 52, 1);
+}
+.highlight-teal {
+	color: rgba(80, 148, 110, 1);
+	fill: rgba(80, 148, 110, 1);
+}
+.highlight-blue {
+	color: rgba(56, 125, 201, 1);
+	fill: rgba(56, 125, 201, 1);
+}
+.highlight-purple {
+	color: rgba(154, 107, 180, 1);
+	fill: rgba(154, 107, 180, 1);
+}
+.highlight-pink {
+	color: rgba(193, 76, 138, 1);
+	fill: rgba(193, 76, 138, 1);
+}
+.highlight-red {
+	color: rgba(207, 81, 72, 1);
+	fill: rgba(207, 81, 72, 1);
+}
+.highlight-default_background {
+	color: rgba(44, 44, 43, 1);
+}
+.highlight-gray_background {
+	background: rgba(42, 28, 0, 0.07);
+}
+.highlight-brown_background {
+	background: rgba(139, 46, 0, 0.086);
+}
+.highlight-orange_background {
+	background: rgba(224, 101, 1, 0.129);
+}
+.highlight-yellow_background {
+	background: rgba(211, 168, 0, 0.137);
+}
+.highlight-teal_background {
+	background: rgba(0, 100, 45, 0.09);
+}
+.highlight-blue_background {
+	background: rgba(0, 124, 215, 0.094);
+}
+.highlight-purple_background {
+	background: rgba(102, 0, 178, 0.078);
+}
+.highlight-pink_background {
+	background: rgba(197, 0, 93, 0.086);
+}
+.highlight-red_background {
+	background: rgba(223, 22, 0, 0.094);
+}
+.block-color-default {
+	color: inherit;
+	fill: inherit;
+}
+.block-color-gray {
+	color: rgba(125, 122, 117, 1);
+	fill: rgba(125, 122, 117, 1);
+}
+.block-color-brown {
+	color: rgba(159, 118, 90, 1);
+	fill: rgba(159, 118, 90, 1);
+}
+.block-color-orange {
+	color: rgba(210, 123, 45, 1);
+	fill: rgba(210, 123, 45, 1);
+}
+.block-color-yellow {
+	color: rgba(203, 148, 52, 1);
+	fill: rgba(203, 148, 52, 1);
+}
+.block-color-teal {
+	color: rgba(80, 148, 110, 1);
+	fill: rgba(80, 148, 110, 1);
+}
+.block-color-blue {
+	color: rgba(56, 125, 201, 1);
+	fill: rgba(56, 125, 201, 1);
+}
+.block-color-purple {
+	color: rgba(154, 107, 180, 1);
+	fill: rgba(154, 107, 180, 1);
+}
+.block-color-pink {
+	color: rgba(193, 76, 138, 1);
+	fill: rgba(193, 76, 138, 1);
+}
+.block-color-red {
+	color: rgba(207, 81, 72, 1);
+	fill: rgba(207, 81, 72, 1);
+}
+.block-color-default_background {
+	color: inherit;
+	fill: inherit;
+}
+.block-color-gray_background {
+	background: rgba(240, 239, 237, 1);
+}
+.block-color-brown_background {
+	background: rgba(245, 237, 233, 1);
+}
+.block-color-orange_background {
+	background: rgba(251, 235, 222, 1);
+}
+.block-color-yellow_background {
+	background: rgba(249, 243, 220, 1);
+}
+.block-color-teal_background {
+	background: rgba(232, 241, 236, 1);
+}
+.block-color-blue_background {
+	background: rgba(229, 242, 252, 1);
+}
+.block-color-purple_background {
+	background: rgba(243, 235, 249, 1);
+}
+.block-color-pink_background {
+	background: rgba(250, 233, 241, 1);
+}
+.block-color-red_background {
+	background: rgba(252, 233, 231, 1);
+}
+.select-value-color-default { background-color: rgba(42, 28, 0, 0.07); }
+.select-value-color-gray { background-color: rgba(28, 19, 1, 0.11); }
+.select-value-color-brown { background-color: rgba(127, 51, 0, 0.156); }
+.select-value-color-orange { background-color: rgba(196, 88, 0, 0.203); }
+.select-value-color-yellow { background-color: rgba(209, 156, 0, 0.282); }
+.select-value-color-green { background-color: rgba(0, 96, 38, 0.156); }
+.select-value-color-blue { background-color: rgba(0, 118, 217, 0.203); }
+.select-value-color-purple { background-color: rgba(92, 0, 163, 0.141); }
+.select-value-color-pink { background-color: rgba(183, 0, 78, 0.152); }
+.select-value-color-red { background-color: rgba(206, 24, 0, 0.164); }
+
+.checkbox {
+	display: inline-flex;
+	vertical-align: text-bottom;
+	width: 16;
+	height: 16;
+	background-size: 16px;
+	margin-left: 2px;
+	margin-right: 5px;
+}
+
+.checkbox-on {
+	background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2016%2016%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%3Crect%20width%3D%2216%22%20height%3D%2216%22%20fill%3D%22%2358A9D7%22%2F%3E%0A%3Cpath%20d%3D%22M6.71429%2012.2852L14%204.9995L12.7143%203.71436L6.71429%209.71378L3.28571%206.2831L2%207.57092L6.71429%2012.2852Z%22%20fill%3D%22white%22%2F%3E%0A%3C%2Fsvg%3E");
+}
+
+.checkbox-off {
+	background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2016%2016%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%3Crect%20x%3D%220.75%22%20y%3D%220.75%22%20width%3D%2214.5%22%20height%3D%2214.5%22%20fill%3D%22white%22%20stroke%3D%22%2336352F%22%20stroke-width%3D%221.5%22%2F%3E%0A%3C%2Fsvg%3E");
+}
+	
+</style><style>@import url('https://cdn.jsdelivr.net/npm/katex@0.16.25/dist/katex-swap.min.css')</style></head><body><article id="3e490b2c-ae94-809f-97b5-c1c3511a8e8d" class="page sans"><header><img class="page-cover-image" src="%E6%B2%99%E7%89%B9%E7%88%BE%E9%85%8D%E8%89%B2&amp;%E8%BE%B0%E5%AE%87%E8%90%BD%E9%9B%81%E9%AB%94/ChatGPT_%E5%9C%96%E5%83%8F_2026%E5%B9%B49%E6%9C%8825%E6%97%A5_%E4%B8%8B%E5%8D%8811_08_58.png" style="object-position:center 50%"/><h1 class="page-title" dir="auto">沙特爾配色&amp;辰宇落雁體</h1><p class="page-description" dir="auto"></p></header><div class="page-body"><h2 id="3e490b2c-ae94-809e-9d0e-f3fedde9fbe9" class="" dir="auto">一、配色：沙特爾配色</h2><h3 id="3e490b2c-ae94-80b3-9c60-f02219ee8599" class="" dir="auto">1. 配色組成</h3><p id="3e490b2c-ae94-80a6-b128-fc3eb1e7d52e" class="" dir="auto">以<strong>沙特爾藍／寶藍色</strong>為主要色彩，再搭配<strong>亮黃色、橘紅色、綠色</strong>等高彩度顏色，形成鮮明的冷暖對比。</p><p id="3e490b2c-ae94-807d-8a62-edd776875a59" class="" dir="auto">整體特色是：</p><ul id="3e490b2c-ae94-802e-a67a-f748bcdb92b8" class="bulleted-list" dir="auto"><li style="list-style-type:disc">色彩鮮豔、飽和度高</li></ul><ul id="3e490b2c-ae94-800e-ac11-ed6cea402f57" class="bulleted-list" dir="auto"><li style="list-style-type:disc">藍色作為主要視覺核心</li></ul><ul id="3e490b2c-ae94-8038-a4c8-e53b96531999" class="bulleted-list" dir="auto"><li style="list-style-type:disc">黃色、橘色增加活潑與溫暖感</li></ul><ul id="3e490b2c-ae94-8053-874a-f2f9e580e215" class="bulleted-list" dir="auto"><li style="list-style-type:disc">綠色讓整體更自然、協調</li></ul><figure id="3e690b2c-ae94-8024-8f35-ff9bf461e7d2" class="image" data-notion-image="%E6%B2%99%E7%89%B9%E7%88%BE%E9%85%8D%E8%89%B2&amp;%E8%BE%B0%E5%AE%87%E8%90%BD%E9%9B%81%E9%AB%94/ChatGPT_%E5%9C%96%E5%83%8F_2026%E5%B9%B49%E6%9C%8825%E6%97%A5_%E4%B8%8B%E5%8D%8811_11_57.png" dir="ltr"><a href="%E6%B2%99%E7%89%B9%E7%88%BE%E9%85%8D%E8%89%B2&amp;%E8%BE%B0%E5%AE%87%E8%90%BD%E9%9B%81%E9%AB%94/ChatGPT_%E5%9C%96%E5%83%8F_2026%E5%B9%B49%E6%9C%8825%E6%97%A5_%E4%B8%8B%E5%8D%8811_11_57.png"><img style="width:703.984375px" src="%E6%B2%99%E7%89%B9%E7%88%BE%E9%85%8D%E8%89%B2&amp;%E8%BE%B0%E5%AE%87%E8%90%BD%E9%9B%81%E9%AB%94/ChatGPT_%E5%9C%96%E5%83%8F_2026%E5%B9%B49%E6%9C%8825%E6%97%A5_%E4%B8%8B%E5%8D%8811_11_57.png"/></a></figure><h3 id="3e490b2c-ae94-802d-9ed0-eb8453ed5680" class="" dir="auto">2. 名稱由來</h3><p id="3e490b2c-ae94-8060-a513-fa0f754b7eae" class="" dir="auto">「<strong>沙特爾藍（Chartres Blue）</strong>」來自法國的<strong>沙特爾大教堂（Chartres Cathedral）</strong>。</p><p id="3e490b2c-ae94-8024-b224-f943b4457e71" class="" dir="auto">教堂著名的中世紀彩繪玻璃大量使用濃郁、通透的藍色，搭配紅、黃、綠等色彩，因此形成非常具有代表性的視覺特色。</p><p id="3e490b2c-ae94-8069-8987-db5c40a65144" class="" dir="auto">這種藍色也讓人聯想到<strong>彩繪玻璃、歐洲教堂、歷史與藝術感</strong>。</p><figure id="3e690b2c-ae94-8071-b121-f2d320a4e4dd" class="image" data-notion-image="%E6%B2%99%E7%89%B9%E7%88%BE%E9%85%8D%E8%89%B2&amp;%E8%BE%B0%E5%AE%87%E8%90%BD%E9%9B%81%E9%AB%94/image.png" dir="ltr"><a href="%E6%B2%99%E7%89%B9%E7%88%BE%E9%85%8D%E8%89%B2&amp;%E8%BE%B0%E5%AE%87%E8%90%BD%E9%9B%81%E9%AB%94/image.png"><img style="width:336px" src="%E6%B2%99%E7%89%B9%E7%88%BE%E9%85%8D%E8%89%B2&amp;%E8%BE%B0%E5%AE%87%E8%90%BD%E9%9B%81%E9%AB%94/image.png"/></a></figure><h3 id="3e490b2c-ae94-802d-b888-f09265f2e886" class="" dir="auto">3. 生活中的應用</h3><p id="3e490b2c-ae94-8014-a519-c1f579eb48ed" class="" dir="auto">這種配色除了可以在教堂彩繪玻璃中看到，也常運用在：</p><ul id="3e490b2c-ae94-804e-b624-d9f60c2a3fb0" class="bulleted-list" dir="auto"><li style="list-style-type:disc"><strong>室內設計</strong>：藍色牆面搭配黃色、橘色家具</li></ul><ul id="3e490b2c-ae94-8050-bf5e-fdeabdfffff3" class="bulleted-list" dir="auto"><li style="list-style-type:disc"><strong>海報與書籍封面</strong>：利用高彩度形成強烈視覺效果</li></ul><ul id="3e490b2c-ae94-806d-b7a9-d77509765211" class="bulleted-list" dir="auto"><li style="list-style-type:disc"><strong>品牌與包裝設計</strong>：提高商品辨識度</li></ul><ul id="3e490b2c-ae94-8061-8fbb-e21eb9edc90b" class="bulleted-list" dir="auto"><li style="list-style-type:disc"><strong>花磚、地毯、抱枕與服裝</strong>：利用不同顏色增加層次<figure id="3e490b2c-ae94-80ce-91a6-cbd10ae59aee" class="image" data-notion-image="%E6%B2%99%E7%89%B9%E7%88%BE%E9%85%8D%E8%89%B2&amp;%E8%BE%B0%E5%AE%87%E8%90%BD%E9%9B%81%E9%AB%94/%E6%88%AA%E5%9C%96_2026-09-23_%E4%B8%8A%E5%8D%889.53.15.png" dir="ltr"><a href="%E6%B2%99%E7%89%B9%E7%88%BE%E9%85%8D%E8%89%B2&amp;%E8%BE%B0%E5%AE%87%E8%90%BD%E9%9B%81%E9%AB%94/%E6%88%AA%E5%9C%96_2026-09-23_%E4%B8%8A%E5%8D%889.53.15.png"><img style="width:666px" src="%E6%B2%99%E7%89%B9%E7%88%BE%E9%85%8D%E8%89%B2&amp;%E8%BE%B0%E5%AE%87%E8%90%BD%E9%9B%81%E9%AB%94/%E6%88%AA%E5%9C%96_2026-09-23_%E4%B8%8A%E5%8D%889.53.15.png"/></a></figure></li></ul><figure id="3e690b2c-ae94-8039-93c0-f4a7cb152b1d" class="image" data-notion-image="%E6%B2%99%E7%89%B9%E7%88%BE%E9%85%8D%E8%89%B2&amp;%E8%BE%B0%E5%AE%87%E8%90%BD%E9%9B%81%E9%AB%94/image%201.png" dir="ltr"><a href="%E6%B2%99%E7%89%B9%E7%88%BE%E9%85%8D%E8%89%B2&amp;%E8%BE%B0%E5%AE%87%E8%90%BD%E9%9B%81%E9%AB%94/image%201.png"><img style="width:704px" src="%E6%B2%99%E7%89%B9%E7%88%BE%E9%85%8D%E8%89%B2&amp;%E8%BE%B0%E5%AE%87%E8%90%BD%E9%9B%81%E9%AB%94/image%201.png"/></a></figure><h3 id="3e490b2c-ae94-8094-85c6-e1ce0721d660" class="" dir="auto">4. 設計圖</h3><figure id="3e690b2c-ae94-8094-9f1b-d6f3cc6ad022" class="image" data-notion-image="%E6%B2%99%E7%89%B9%E7%88%BE%E9%85%8D%E8%89%B2&amp;%E8%BE%B0%E5%AE%87%E8%90%BD%E9%9B%81%E9%AB%94/ChatGPT_%E5%9C%96%E5%83%8F_2026%E5%B9%B49%E6%9C%8825%E6%97%A5_%E4%B8%8B%E5%8D%8811_08_27.png" dir="ltr"><a href="%E6%B2%99%E7%89%B9%E7%88%BE%E9%85%8D%E8%89%B2&amp;%E8%BE%B0%E5%AE%87%E8%90%BD%E9%9B%81%E9%AB%94/ChatGPT_%E5%9C%96%E5%83%8F_2026%E5%B9%B49%E6%9C%8825%E6%97%A5_%E4%B8%8B%E5%8D%8811_08_27.png"><img style="width:703.984375px" src="%E6%B2%99%E7%89%B9%E7%88%BE%E9%85%8D%E8%89%B2&amp;%E8%BE%B0%E5%AE%87%E8%90%BD%E9%9B%81%E9%AB%94/ChatGPT_%E5%9C%96%E5%83%8F_2026%E5%B9%B49%E6%9C%8825%E6%97%A5_%E4%B8%8B%E5%8D%8811_08_27.png"/></a></figure><hr id="3e490b2c-ae94-806c-803d-d6cdb93752dd" dir="auto"/><h3 id="3e490b2c-ae94-80ab-9576-e7849dbc2b6e" class="" dir="auto">5. 圖卡</h3><figure id="3e490b2c-ae94-80b9-b193-d3d1323186fb" class="image" data-notion-image="%E6%B2%99%E7%89%B9%E7%88%BE%E9%85%8D%E8%89%B2&amp;%E8%BE%B0%E5%AE%87%E8%90%BD%E9%9B%81%E9%AB%94/24f9d723-993c-4106-9f32-d5af4eb8c6cb.png" dir="ltr"><a href="%E6%B2%99%E7%89%B9%E7%88%BE%E9%85%8D%E8%89%B2&amp;%E8%BE%B0%E5%AE%87%E8%90%BD%E9%9B%81%E9%AB%94/24f9d723-993c-4106-9f32-d5af4eb8c6cb.png"><img style="width:704px" src="%E6%B2%99%E7%89%B9%E7%88%BE%E9%85%8D%E8%89%B2&amp;%E8%BE%B0%E5%AE%87%E8%90%BD%E9%9B%81%E9%AB%94/24f9d723-993c-4106-9f32-d5af4eb8c6cb.png"/></a></figure><h3 id="3e490b2c-ae94-80d1-ab17-d720507fb71c" class="" dir="auto">6. AI對話連結</h3><p id="3e490b2c-ae94-80c9-9514-f42c6c7c1af3" class="" dir="auto"><a href="https://chatgpt.com/share/6ab3359c-e684-83ee-a115-59e86e1a65f1">https://chatgpt.com/share/6ab3359c-e684-83ee-a115-59e86e1a65f1</a></p><h2 id="3e490b2c-ae94-80d5-8824-ed194b4ea857" class="" dir="auto">二、字體：辰宇落雁體</h2><h3 id="3e490b2c-ae94-8060-b746-d2ae1eb2ee0b" class="" dir="auto">1. 名稱由來</h3><p id="3e490b2c-ae94-8076-a47c-f9bddcfcdc1d" class="" dir="auto">「辰宇」來自兩位創作者<strong>劉韋辰</strong>與<strong>王立宇</strong>名字中的「辰」與「宇」。</p><p id="3e490b2c-ae94-805f-94af-f9c2e078ee55" class="" dir="auto">「落雁」則取自「<strong>沉魚落雁</strong>」的諧音，因此形成「辰宇落雁體」這個有趣又具有個人特色的名稱。</p><h3 id="3e490b2c-ae94-800b-b443-c63a5a29a419" class="" dir="auto">2. 字體特色</h3><p id="3e490b2c-ae94-80fd-a3be-fafb94cf7cd9" class="" dir="auto">辰宇落雁體是一款具有明顯<strong>手寫感</strong>的字體，特色包括：</p><ul id="3e490b2c-ae94-80de-9146-c956b3e0cacf" class="bulleted-list" dir="auto"><li style="list-style-type:disc">筆畫較細、輕盈</li></ul><ul id="3e490b2c-ae94-80b5-b701-f302b7b2ee06" class="bulleted-list" dir="auto"><li style="list-style-type:disc">保留自然書寫的不規則感</li></ul><ul id="3e490b2c-ae94-809e-9bbe-f858cc33f61b" class="bulleted-list" dir="auto"><li style="list-style-type:disc">不像一般電腦字體那麼工整</li></ul><ul id="3e490b2c-ae94-8037-a853-fe3b22aba342" class="bulleted-list" dir="auto"><li style="list-style-type:disc">給人<strong>親切、自然、文藝、溫柔</strong>的感覺</li></ul><ul id="3e490b2c-ae94-8070-a97c-c9da9e0801fb" class="bulleted-list" dir="auto"><li style="list-style-type:disc">具有較強的「人味」與手作感</li></ul><h3 id="3e490b2c-ae94-805c-8706-e745a5b286b1" class="" dir="auto">3. 生活中的應用</h3><p id="3e490b2c-ae94-8025-9270-c86edc7a34e2" class="" dir="auto">這類字體常出現在：</p><ul id="3e490b2c-ae94-804d-af80-cf5c011712bf" class="bulleted-list" dir="auto"><li style="list-style-type:disc">社群圖文</li></ul><ul id="3e490b2c-ae94-8079-aedc-f77ac0424a36" class="bulleted-list" dir="auto"><li style="list-style-type:disc">海報與活動文宣</li></ul><ul id="3e490b2c-ae94-809a-9f2a-f2b1ead506d1" class="bulleted-list" dir="auto"><li style="list-style-type:disc">書籍封面、明信片</li></ul><ul id="3e490b2c-ae94-802f-9254-ca402551e969" class="bulleted-list" dir="auto"><li style="list-style-type:disc">品牌包裝與文創商品</li></ul><ul id="3e490b2c-ae94-80a5-9971-fba111089f00" class="bulleted-list" dir="auto"><li style="list-style-type:disc">影片字幕、簡報標題</li></ul><figure id="3e490b2c-ae94-80c9-8ff5-d27975bae042" class="image" data-notion-image="%E6%B2%99%E7%89%B9%E7%88%BE%E9%85%8D%E8%89%B2&amp;%E8%BE%B0%E5%AE%87%E8%90%BD%E9%9B%81%E9%AB%94/%E6%88%AA%E5%9C%96_2026-09-23_%E4%B8%8A%E5%8D%889.55.07.png" dir="ltr"><a href="%E6%B2%99%E7%89%B9%E7%88%BE%E9%85%8D%E8%89%B2&amp;%E8%BE%B0%E5%AE%87%E8%90%BD%E9%9B%81%E9%AB%94/%E6%88%AA%E5%9C%96_2026-09-23_%E4%B8%8A%E5%8D%889.55.07.png"><img style="width:704px" src="%E6%B2%99%E7%89%B9%E7%88%BE%E9%85%8D%E8%89%B2&amp;%E8%BE%B0%E5%AE%87%E8%90%BD%E9%9B%81%E9%AB%94/%E6%88%AA%E5%9C%96_2026-09-23_%E4%B8%8A%E5%8D%889.55.07.png"/></a></figure><figure id="3e490b2c-ae94-8054-9c3d-ceb394485ca7" class="image" data-notion-image="%E6%B2%99%E7%89%B9%E7%88%BE%E9%85%8D%E8%89%B2&amp;%E8%BE%B0%E5%AE%87%E8%90%BD%E9%9B%81%E9%AB%94/%E6%88%AA%E5%9C%96_2026-09-23_%E4%B8%8A%E5%8D%889.55.16.png" dir="ltr"><a href="%E6%B2%99%E7%89%B9%E7%88%BE%E9%85%8D%E8%89%B2&amp;%E8%BE%B0%E5%AE%87%E8%90%BD%E9%9B%81%E9%AB%94/%E6%88%AA%E5%9C%96_2026-09-23_%E4%B8%8A%E5%8D%889.55.16.png"><img style="width:704px" src="%E6%B2%99%E7%89%B9%E7%88%BE%E9%85%8D%E8%89%B2&amp;%E8%BE%B0%E5%AE%87%E8%90%BD%E9%9B%81%E9%AB%94/%E6%88%AA%E5%9C%96_2026-09-23_%E4%B8%8A%E5%8D%889.55.16.png"/></a></figure><hr id="3e490b2c-ae94-8029-ab4c-c74e02c2099e" dir="auto"/><h3 id="3e490b2c-ae94-803b-b4bf-e6f2e59400a2" class="" dir="auto">4. 圖卡</h3><figure id="3e490b2c-ae94-80f8-ba0e-c6f60f58211d" class="image" data-notion-image="%E6%B2%99%E7%89%B9%E7%88%BE%E9%85%8D%E8%89%B2&amp;%E8%BE%B0%E5%AE%87%E8%90%BD%E9%9B%81%E9%AB%94/ChatGPT_Image_2026%E5%B9%B49%E6%9C%8823%E6%97%A5_%E4%B8%8A%E5%8D%8810_14_37.png" dir="ltr"><a href="%E6%B2%99%E7%89%B9%E7%88%BE%E9%85%8D%E8%89%B2&amp;%E8%BE%B0%E5%AE%87%E8%90%BD%E9%9B%81%E9%AB%94/ChatGPT_Image_2026%E5%B9%B49%E6%9C%8823%E6%97%A5_%E4%B8%8A%E5%8D%8810_14_37.png"><img style="width:704px" src="%E6%B2%99%E7%89%B9%E7%88%BE%E9%85%8D%E8%89%B2&amp;%E8%BE%B0%E5%AE%87%E8%90%BD%E9%9B%81%E9%AB%94/ChatGPT_Image_2026%E5%B9%B49%E6%9C%8823%E6%97%A5_%E4%B8%8A%E5%8D%8810_14_37.png"/></a></figure><h3 id="3e490b2c-ae94-8026-849a-d783c157c238" class="" dir="auto">5. AI對話連結</h3><p id="3e490b2c-ae94-80bf-833c-ce5ca426da2e" class="" dir="auto"><a href="https://chatgpt.com/s/m_6ab3362bee148191ac77ea1a5cf7e0be">https://chatgpt.com/s/m_6ab3362bee148191ac77ea1a5cf7e0be</a></p><h2 id="3e490b2c-ae94-8097-9a7c-e9a3089f5ce0" class="" dir="auto">三、配色＋字體的搭配效果</h2><p id="3e490b2c-ae94-8076-b5b5-cc49a635574e" class="" dir="auto">沙特爾配色本身<strong>鮮豔、強烈、有藝術感</strong>，辰宇落雁體則比較<strong>自然、柔和、有手寫溫度</strong>。</p><p id="3e490b2c-ae94-8038-8682-d3d74cfd823f" class="" dir="auto">兩者結合後，可以形成：</p><p id="3e490b2c-ae94-8074-85bb-e88c4b88faa4" class="" dir="auto"><strong>「鮮明活潑的色彩＋自然手寫的文字」，呈現具有藝術感、人文感與生活感的視覺風格。</strong></p><figure id="3e690b2c-ae94-8046-a2c0-cc6fa7d424cd" class="image" data-notion-image="%E6%B2%99%E7%89%B9%E7%88%BE%E9%85%8D%E8%89%B2&amp;%E8%BE%B0%E5%AE%87%E8%90%BD%E9%9B%81%E9%AB%94/ChatGPT_%E5%9C%96%E5%83%8F_2026%E5%B9%B49%E6%9C%8825%E6%97%A5_%E4%B8%8B%E5%8D%8811_15_44.png" dir="ltr"><a href="%E6%B2%99%E7%89%B9%E7%88%BE%E9%85%8D%E8%89%B2&amp;%E8%BE%B0%E5%AE%87%E8%90%BD%E9%9B%81%E9%AB%94/ChatGPT_%E5%9C%96%E5%83%8F_2026%E5%B9%B49%E6%9C%8825%E6%97%A5_%E4%B8%8B%E5%8D%8811_15_44.png"><img style="width:703.984375px" src="%E6%B2%99%E7%89%B9%E7%88%BE%E9%85%8D%E8%89%B2&amp;%E8%BE%B0%E5%AE%87%E8%90%BD%E9%9B%81%E9%AB%94/ChatGPT_%E5%9C%96%E5%83%8F_2026%E5%B9%B49%E6%9C%8825%E6%97%A5_%E4%B8%8B%E5%8D%8811_15_44.png"/></a></figure><h2 id="3e490b2c-ae94-8070-9bed-f141ae3140d7" class="" dir="auto">四、心得</h2><p id="3e490b2c-ae94-80ac-a022-fdee57aa5436" class="" dir="auto">這次我選擇沙特爾配色，是因為第一眼看到就覺得真的很好看，顏色雖然鮮豔，但搭配起來不會讓人覺得太雜亂，反而有一種很有藝術感、很有層次的感覺。我後來特別選擇用室內設計來呈現，也是因為覺得這組配色放在空間裡特別好看，比起單純看色票，更能感受到不同顏色之間的搭配效果。</p><p id="3e490b2c-ae94-804c-9d4f-d9139f040b82" class="" dir="auto">字體的部分，我選擇辰宇落雁體，是因為這本來就是我平常很常使用、也很喜歡的一款字體。這次查了它的由來之後，才知道竟然是從高中生的自主學習發展出來的，讓我覺得很厲害。想到我以前做學習歷程時，大多都只是做一些規模比較小的作品，看到他們可以把一個想法真的做成完整字體，甚至後來有這麼多人使用，會覺得很佩服。</p><p id="3e490b2c-ae94-80e1-b416-c97e21f1313e" class="" dir="auto">這次實際把沙特爾配色和辰宇落雁體結合後，我覺得兩者意外地很搭。沙特爾配色本身很鮮明、有藝術感，辰宇落雁體則比較自然、有人味，搭在一起不但不衝突，反而讓整體看起來更有特色，而且真的很好看。</p></div></article><span class="sans" style="font-size:14px;padding-top:2em"></span></body></html>
